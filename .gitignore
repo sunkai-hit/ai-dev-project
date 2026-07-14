@@ -31,3 +31,29 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Java
+target/
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/timing.properties
+
+# Node.js
+node_modules/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Operating system
+.DS_Store
+Thumbs.db
